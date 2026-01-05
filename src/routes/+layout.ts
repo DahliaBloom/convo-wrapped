@@ -1,0 +1,4 @@
+// This enables static site generation for all routes
+export const prerender = true;
+export const trailingSlash = 'always';
+
